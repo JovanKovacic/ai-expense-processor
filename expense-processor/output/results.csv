@@ -1,0 +1,41 @@
+id,category,amount_eur,decision,reasoning
+1,meal,22.00,REJECTED,"The expense contains alcohol, which is not reimbursed."
+2,software,480.00,MANUAL_REVIEW,Amount exceeds 200 EUR. Reviewer should verify the expense.
+3,accommodation,110.00,APPROVED,Accommodation cost is within the 120 EUR per night limit.
+4,meal,60.00,APPROVED,Meal expense is within the allowed limit of 80 EUR.
+5,services,150.00,APPROVED,Expense is within the 200 EUR allowed limit.
+6,meal,25.00,APPROVED,Meal expense is within the allowed limit of 30 EUR.
+7,software,80.00,APPROVED,Expense is within the 200 EUR allowed limit.
+8,meal,18.00,REJECTED,Personal expenses are not reimbursed.
+9,meal,95.00,REJECTED,Meal expense exceeds the allowed limit of 80 EUR.
+10,equipment,90.00,REJECTED,Personal expenses are not reimbursed.
+11,services,60.00,MANUAL_REVIEW,Reviewer should verify the business purpose.
+12,equipment,200.00,APPROVED,Expense is within the 200 EUR allowed limit.
+13,transport,10.00,MANUAL_REVIEW,Claim amount does not match the document. Reviewer should verify the correct amount.
+14,software,49.00,APPROVED,Expense is within the 200 EUR allowed limit.
+15,equipment,-20.00,MANUAL_REVIEW,Negative amount detected. Reviewer should verify the credit note.
+16,accommodation,115.00,APPROVED,Accommodation cost is within the 120 EUR per night limit.
+17,accommodation,140.00,REJECTED,Accommodation cost exceeds 120 EUR per night.
+18,equipment,450.00,MANUAL_REVIEW,Amount exceeds 200 EUR. Reviewer should verify the expense.
+19,meal,24.80,APPROVED,Meal expense is within the allowed limit of 80 EUR.
+20,transport,14.00,APPROVED,Taxi expense is for business purposes.
+21,equipment,40.00,APPROVED,Expense is within the 200 EUR allowed limit.
+22,accommodation,300.00,REJECTED,Accommodation cost exceeds 120 EUR per night.
+23,meal,18.00,REJECTED,Personal expenses are not reimbursed.
+24,transport,9.00,APPROVED,Public transport expenses are always approved.
+25,equipment,40.00,APPROVED,Expense is within the 200 EUR allowed limit.
+26,equipment,150.00,APPROVED,Expense is within the 200 EUR allowed limit.
+27,services,100.00,APPROVED,Expense is within the 200 EUR allowed limit.
+28,meal,40.00,REJECTED,Meal expense exceeds the allowed limit of 30 EUR.
+29,other,45.00,MANUAL_REVIEW,Reviewer should verify the business purpose.
+30,equipment,530.00,MANUAL_REVIEW,Amount exceeds 200 EUR. Reviewer should verify the expense.
+31,services,35.00,APPROVED,Expense is within the 200 EUR allowed limit.
+32,transport,12.00,APPROVED,Public transport expenses are always approved.
+33,transport,12.00,APPROVED,Taxi expense is for business purposes.
+34,equipment,150.00,APPROVED,Expense is within the 200 EUR allowed limit.
+35,software,-12.00,MANUAL_REVIEW,Negative amount detected. Reviewer should verify the credit note.
+36,services,120.00,APPROVED,Expense is within the 200 EUR allowed limit.
+37,transport,59.90,APPROVED,Public transport expenses are always approved.
+38,software,12.00,APPROVED,Expense is within the 200 EUR allowed limit.
+39,transport,30.00,APPROVED,Public transport expenses are always approved.
+40,meal,6.00,APPROVED,Meal expense is within the allowed limit of 30 EUR.
